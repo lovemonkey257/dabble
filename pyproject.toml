@@ -20,7 +20,7 @@ dependencies = [
     "pyaudio>=0.2.14",
     "python-statemachine==2.5.0",
     "rpi-lgpio==0.6",
-    "setuptools==83.0.0",
+    "setuptools>=83.2.2",
     "soundcard==0.4.6",
     "st7735==1.0.0",
     "systemd>=0.17.1",
