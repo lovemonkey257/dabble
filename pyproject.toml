@@ -4,6 +4,7 @@ version = "0.0.1"
 requires-python = ">=3.11"
 dependencies = [
     "adafruit-python-shell>=1.9.1",
+    "certifi>=2026.10.18",
     "dbus-python>=1.4.0",
     "gpiodevice==0.0.5",
     "gpiozero>=2.0.1.post3",
