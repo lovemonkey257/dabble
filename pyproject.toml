@@ -4,6 +4,7 @@ version = "0.0.1"
 requires-python = ">=3.11"
 dependencies = [
     "adafruit-python-shell>=1.9.1",
+    "certifi>=2026.10.18",
     "dbus-python>=1.4.0",
     "gpiodevice==0.0.5",
     "gpiozero>=2.0.1.post3",
@@ -19,7 +20,7 @@ dependencies = [
     "pyaudio>=0.2.14",
     "python-statemachine==2.5.0",
     "rpi-lgpio==0.6",
-    "setuptools==83.0.0",
+    "setuptools>=83.2.2",
     "soundcard==0.4.6",
     "st7735==1.0.0",
     "systemd>=0.17.1",
